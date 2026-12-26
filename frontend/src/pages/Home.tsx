@@ -1,8 +1,9 @@
-import { ArrowDown, ArrowRight } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { homeExperience } from '../data/experiences'
 import { CategoryShowcase } from '../features/categories/CategoryShowcase'
 import { FeaturedShowcase } from '../features/catalog/FeaturedShowcase'
+import { HeroSlider } from '../components/content/HeroSlider'
 import { VisitSection } from '../components/content/VisitSection'
 import { RevealSection } from '../components/ui/RevealSection'
 import { homeContent } from '../data/home'
@@ -10,54 +11,13 @@ import { site } from '../data/site'
 import { usePageMeta } from '../lib/usePageMeta'
 
 export default function Home() {
-  const hero = homeContent.hero
   const experience = homeExperience
   usePageMeta(`${homeContent.pageTitle} | ${site.name}`, homeContent.pageDescription)
 
   return (
     <>
       <main className="home-page">
-        <section aria-labelledby="home-heading" className="home-hero" id="anasayfa">
-          <div className="home-hero__copy">
-            <p className="section-eyebrow">{hero.eyebrow}</p>
-            <h1 id="home-heading">{hero.title}</h1>
-            <p className="home-hero__description">{hero.description}</p>
-            <div className="home-hero__actions">
-              <Link
-                className="button button--primary"
-                to={hero.primaryAction.href}
-              >
-                {hero.primaryAction.label}
-                <ArrowRight aria-hidden="true" size={17} />
-              </Link>
-              <Link
-                className="button button--outline"
-                to={hero.secondaryAction.href}
-              >
-                {hero.secondaryAction.label}
-              </Link>
-            </div>
-            <a className="home-hero__scroll" href="#kategoriler">
-              <span>{hero.scrollAction}</span>
-              <ArrowDown aria-hidden="true" size={15} />
-            </a>
-          </div>
-
-          <figure className="home-hero__visual">
-            <div className="home-hero__image-wrap">
-              <img
-                alt={hero.imageAlt}
-                decoding="async"
-                fetchPriority="high"
-                src={hero.image}
-              />
-              <div aria-hidden="true" className="home-hero__image-shade" />
-              <figcaption>{hero.imageCaption}</figcaption>
-            </div>
-            <span aria-hidden="true" className="home-hero__plinth" />
-            <span aria-hidden="true" className="home-hero__lamp" />
-          </figure>
-        </section>
+        <HeroSlider />
 
         <CategoryShowcase />
 

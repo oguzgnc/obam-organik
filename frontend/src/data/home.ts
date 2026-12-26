@@ -1,23 +1,22 @@
 import cafeImage from '../assets/magaza-kafe.jpg'
 import storeImage from '../assets/magaza-ic-mekan.jpg'
 
+export type HeroSlide = {
+  id: string
+  eyebrow: string
+  title: string
+  description: string
+  image: string
+  imageAlt: string
+  imagePosition?: string
+  primaryAction: { label: string; href: string }
+  secondaryAction: { label: string; href: string }
+}
+
 export const homeContent = {
   pageTitle: 'Doğanın En Saf Hali, Modern Sofranızda.',
   pageDescription:
     'Bebek ek gıdadan glutensiz seçkilere, yöresel lezzetlerden taze şarküteri ve butik kahve deneyimine kadar güvenilir organik yaşam.',
-  hero: {
-    eyebrow: 'DOĞAL • KATKISIZ • SEÇKİN',
-    title: 'Doğanın En Saf Hali, Modern Sofranızda.',
-    description:
-      'Bebek ek gıdadan glutensiz seçkilere, yöresel lezzetlerden taze şarküteri ve butik kahve deneyimine kadar güvenilir organik yaşam.',
-    primaryAction: { label: 'Ürünleri Keşfet', href: '/urunler' },
-    secondaryAction: { label: 'Mağazamızı Tanıyın', href: '/hikayemiz' },
-    scrollAction: 'Seçkimizi keşfedin',
-    image: storeImage,
-    imageAlt:
-      'OBAM ORGANİK mağazası; ahşap reyonlar, şarküteri tezgâhı ve özenle sergilenen ürünler',
-    imageCaption: 'Özenle seçilmiş lezzetler, sıcak bir mağaza deneyimi.',
-  },
   categories: {
     eyebrow: 'Özenle seçilmiş',
     title: 'Reyonlarımız',
@@ -26,6 +25,49 @@ export const homeContent = {
     actionLabel: 'Reyonu keşfet',
   },
 }
+
+export const heroSlides: HeroSlide[] = [
+  {
+    id: 'store',
+    eyebrow: 'DOĞAL • KATKISIZ • SEÇKİN',
+    title: 'Doğanın En Saf Hali, Modern Sofranızda.',
+    description:
+      'Güvenilir üreticilerden seçilmiş doğal lezzetlerle sofranıza iyi gelen bir başlangıç.',
+    image: storeImage,
+    imageAlt:
+      'OBAM ORGANİK mağazasında ahşap raflar ve özenle sergilenen doğal ürünler',
+    primaryAction: { label: 'Ürünleri Keşfet', href: '/urunler' },
+    secondaryAction: { label: 'Mağazamızı Tanıyın', href: '/hikayemiz' },
+  },
+  {
+    id: 'cafe',
+    eyebrow: 'BUTİK KAFE & TADIM',
+    title: 'Sıcak Kahve ve Taze İçecekler Mağazamızda.',
+    description:
+      'Nitelikli kahveler, canlı kombuchalar ve soğuk sıkım meyve sularıyla keyifli bir mola.',
+    image: cafeImage,
+    imageAlt: 'OBAM ORGANİK mağazasının sıcak ışıklı butik kafe alanı',
+    primaryAction: { label: 'Kafe Menüsünü İncele', href: '/kafe' },
+    secondaryAction: { label: 'Bizi Ziyaret Edin', href: '/iletisim' },
+  },
+  {
+    id: 'deli',
+    eyebrow: 'GURME ŞARKÜTERİ',
+    title: 'Anadolu’dan Sofranıza, Güvenilir Seçkiler.',
+    description:
+      'Özenle olgunlaştırılmış peynirler ve yöresel tatlarla sofranıza yeni bir lezzet katın.',
+    // TODO: Replace with a dedicated deli/display photo when one is available.
+    image: storeImage,
+    imageAlt:
+      'OBAM ORGANİK mağazasında şarküteri tezgâhı ve seçkin yöresel lezzetler',
+    imagePosition: '12% 78%',
+    primaryAction: {
+      label: 'Şarküteriyi Keşfet',
+      href: '/urunler?kategori=sarkuteri',
+    },
+    secondaryAction: { label: 'Tüm Ürünler', href: '/urunler' },
+  },
+]
 
 export const categories = [
   {
