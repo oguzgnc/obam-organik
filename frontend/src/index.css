@@ -1,0 +1,81 @@
+@import '@fontsource/cormorant-garamond/latin-ext-400.css';
+@import '@fontsource/cormorant-garamond/latin-ext-500.css';
+@import '@fontsource/plus-jakarta-sans/latin-ext-400.css';
+@import '@fontsource/plus-jakarta-sans/latin-ext-500.css';
+@import '@fontsource/plus-jakarta-sans/latin-ext-600.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-green-900: #14291e;
+  --color-green-700: #1e3d2b;
+  --color-green-500: #4a6652;
+  --color-cream-50: #faf6ee;
+  --color-cream-100: #f2ebdd;
+  --color-sand-300: #e3d6c0;
+  --color-oak-400: #c49a6c;
+  --color-brown-600: #7a5033;
+  --color-brown-800: #4a301f;
+  --color-amber-500: #d49b35;
+  --color-brass-400: #b89a62;
+  --color-terracotta: #b0613f;
+  --color-ink: #1f2620;
+  --color-muted: #5c6660;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', Arial, sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-cream-50);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --green-900: var(--color-green-900);
+  --green-700: var(--color-green-700);
+  --green-500: var(--color-green-500);
+  --cream-50: var(--color-cream-50);
+  --cream-100: var(--color-cream-100);
+  --sand-300: var(--color-sand-300);
+  --oak-400: var(--color-oak-400);
+  --brown-600: var(--color-brown-600);
+  --brown-800: var(--color-brown-800);
+  --amber-500: var(--color-amber-500);
+  --brass-400: var(--color-brass-400);
+  --terracotta: var(--color-terracotta);
+  --ink: var(--color-ink);
+  --muted: var(--color-muted);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--cream-50);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a,
+input {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--green-700);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--cream-50);
+  background: var(--green-700);
+}

@@ -1,0 +1,16 @@
+{
+  "name": "obam-organik",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=@obam-organik/frontend",
+    "dev:backend": "npm run dev --workspace=@obam-organik/backend",
+    "build:frontend": "npm run build --workspace=@obam-organik/frontend",
+    "build:backend": "npm run build --workspace=@obam-organik/backend",
+    "typecheck:frontend": "npm run typecheck --workspace=@obam-organik/frontend",
+    "lint:frontend": "npm run lint --workspace=@obam-organik/frontend"
+  }
+}
